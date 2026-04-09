@@ -1,0 +1,3 @@
+; Коды ошибок
+ERR_CORRECT = 0
+ERR_SHADER_CMPL=1
